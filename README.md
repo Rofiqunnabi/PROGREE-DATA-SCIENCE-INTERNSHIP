@@ -47,7 +47,7 @@ The dataset contains **1,000 book records**, including titles, prices, numeric r
 
 ## Task 03 — Customer Segmentation
 
-The third task applies unsupervised machine learning to retail transaction data. Customer-level behavioral features are created from the available UCI Online Retail dataset, standardized, reduced with PCA, and grouped using K-Means.
+The third task applies unsupervised machine learning to retail transaction data. Customer-level behavioral features are created from the available UCI Online Retail dataset, standardized, reduced with PCA, and grouped using K-Means. The notebook and task README are currently in the repository; generated CSV outputs, plots, and the formal report are prepared separately and still need to be uploaded.
 
 The executed analysis retained **4,338 customers** from **392,617 cleaned transaction rows**. The selected model used **two clusters**, with a Silhouette Score of **0.3650**. The notebook and task README explain the workflow, results, and dataset-specific limitations.
 
@@ -68,7 +68,7 @@ The notebooks download or load their source datasets as described in the code. L
 
 - Results are based on the data and execution environment available when each notebook was run.
 - Task 03 includes explicit notes about proxy metrics caused by missing source columns; these should be considered when interpreting the segments.
-- Task 01's LinkedIn post evidence and Task 04 materials can be added as their supporting files become available.
+- Task 01's LinkedIn post URL/screenshot has not yet been added as evidence. Task 04 materials will be added when that task is completed.
 
 ---
 
