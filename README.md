@@ -1,8 +1,8 @@
 # PROGREE Data Science Internship
 
-This repository documents the practical work I completed during the **PROGREE Remote Data Science Internship**. Each task is kept in its own folder so the notebooks, datasets, visual results, and reports are easy to review.
+This repository documents the practical work completed during the **PROGREE Remote Data Science Internship**. Each task is organized in a separate folder so the notebooks, datasets, generated outputs, visualizations, and reports are easy to review.
 
-The projects focus on working with real datasets, building Python-based workflows, and explaining what the results mean—not just producing code.
+The projects focus on practical data collection, preprocessing, exploratory analysis, machine learning, and communicating results.
 
 ## Internship progress
 
@@ -13,7 +13,7 @@ The projects focus on working with real datasets, building Python-based workflow
 | 03 | Customer Segmentation with Clustering | Completed |
 | 04 | Time-Series Forecasting & Interpretability | Upcoming |
 
-## Repository layout
+## Repository structure
 
 ```text
 PROGREE-DATA-SCIENCE-INTERNSHIP/
@@ -33,42 +33,61 @@ PROGREE-DATA-SCIENCE-INTERNSHIP/
     ├── PROGREE_Task_03_Customer_Segmentation_Report.docx
     ├── PROGREE_Task_03_Customer_Segmentation_Report.pdf
     └── visualizations/
+        ├── cluster_distribution.png
+        ├── cluster_profile_heatmap.png
+        ├── customer_segmentation_pca_2d.png
+        ├── elbow_method.png
+        ├── feature_distributions.png
+        ├── pca_explained_variance.png
+        └── silhouette_scores.png
 ```
 
 ## Task 02 — Automated Web Scraping
 
-The second task involved building a small web-scraping pipeline using the Books to Scrape practice website. The notebook collects book information across catalogue pages and stores the extracted records in a CSV file.
+Built a Python web-scraping pipeline using the [Books to Scrape](https://books.toscrape.com/) practice website. The notebook collects book information across catalogue pages and exports the extracted records to CSV.
 
-The dataset contains **1,000 book records**, including titles, prices, numeric ratings, availability status, and product URLs.
+The committed dataset contains **1,000 book records**, including titles, prices, numeric ratings, availability status, and product URLs.
 
-**Main tools:** Python, Requests, BeautifulSoup, lxml, Pandas, and Google Colab.
+**Tools:** Python, Requests, BeautifulSoup, lxml, Pandas, and Google Colab.
 
-[Open Task 02](./Task-02-Web-Scraping/)
+- [Task 02 project folder](./Task-02-Web-Scraping/)
+- [Task 02 notebook](./Task-02-Web-Scraping/PROGREE_Task_02_Web_Scraping.ipynb)
+- [Task 02 report (DOCX)](./Task-02-Web-Scraping/PROGREE_Task_02_Report.docx)
+- [Extracted dataset (CSV)](./Task-02-Web-Scraping/extracted_books.csv)
 
 ## Task 03 — Customer Segmentation
 
-The third task applies unsupervised machine learning to retail transaction data. Customer-level behavioral features are created from the available UCI Online Retail dataset, standardized, reduced with PCA, and grouped using K-Means. The notebook and task README are currently in the repository; generated CSV outputs, plots, and the formal report are prepared separately and still need to be uploaded.
+Applied unsupervised machine learning to the UCI Online Retail dataset. Customer-level behavioral features were engineered, standardized, reduced with PCA, and grouped using K-Means clustering.
 
-The executed analysis retained **4,338 customers** from **392,617 cleaned transaction rows**. The selected model used **two clusters**, with a Silhouette Score of **0.3650**. The notebook and task README explain the workflow, results, and dataset-specific limitations.
+The completed analysis retained **4,338 customers** from **392,617 cleaned transaction rows**. The selected model used **two clusters**, with a Silhouette Score of **0.3650** and **98.18%** explained variance retained across four PCA components.
 
-**Main tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, and Scikit-learn.
+**Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, and Scikit-learn.
 
-[Open Task 03](./Task-03-Customer-Segmentation/)
+- [Task 03 project folder](./Task-03-Customer-Segmentation/)
+- [Task 03 notebook](./Task-03-Customer-Segmentation/PROGREE_Task_03_Customer_Segmentation.ipynb)
+- [Task 03 report (PDF)](./Task-03-Customer-Segmentation/PROGREE_Task_03_Customer_Segmentation_Report.pdf)
+- [Task 03 report (DOCX)](./Task-03-Customer-Segmentation/PROGREE_Task_03_Customer_Segmentation_Report.docx)
+- [Customer-level results](./Task-03-Customer-Segmentation/customer_segments.csv)
+- [Cluster summary](./Task-03-Customer-Segmentation/cluster_summary.csv)
+- [Evaluation comparison](./Task-03-Customer-Segmentation/silhouette_comparison.csv)
+- [Visualizations](./Task-03-Customer-Segmentation/visualizations/)
+
+**Interpretation note:** The available dataset version does not include `InvoiceNo` or `StockCode`. Frequency, UniqueProducts, and AverageOrderValue therefore use documented proxy definitions. See the Task 03 README and report before interpreting the segments.
 
 ## Reproducing the projects
 
-1. Open the relevant `.ipynb` notebook in Google Colab or Jupyter Notebook.
-2. Read the notes at the beginning of the notebook, especially the dataset requirements.
-3. Run the notebook cells from top to bottom.
-4. Check the generated CSV files and visualizations against the results described in the task README.
+1. Open the relevant notebook in Google Colab or Jupyter Notebook.
+2. Read the dataset and methodology notes at the beginning of the notebook.
+3. Run the notebook cells in order.
+4. Compare the generated outputs with the committed CSV files and visualizations.
 
-The notebooks download or load their source datasets as described in the code. Large raw datasets are not committed to this repository when they can be retrieved from their original source.
+Large raw source datasets are not committed when they can be retrieved from their original source. Results may vary if the source data or execution environment changes.
 
 ## Notes
 
-- Results are based on the data and execution environment available when each notebook was run.
-- Task 03 includes explicit notes about proxy metrics caused by missing source columns; these should be considered when interpreting the segments.
-- Task 01's LinkedIn post URL/screenshot has not yet been added as evidence. Task 04 materials will be added when that task is completed.
+- Task 01 is marked completed in the internship progress table; its LinkedIn evidence link has not yet been added to this repository.
+- Task 04 materials will be added after the task is completed.
+- Task 03 includes explicit notes about proxy metrics caused by missing source columns.
 
 ---
 
