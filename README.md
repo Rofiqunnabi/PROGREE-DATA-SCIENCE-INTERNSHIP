@@ -1,56 +1,75 @@
 # PROGREE Data Science Internship
 
-This repository contains the tasks and project work completed during the Progree Remote Data Science Internship.
+This repository documents the practical work I completed during the **PROGREE Remote Data Science Internship**. Each task is kept in its own folder so the notebooks, datasets, visual results, and reports are easy to review.
 
-## Internship Tasks
+The projects focus on working with real datasets, building Python-based workflows, and explaining what the results mean—not just producing code.
+
+## Internship progress
 
 | Task | Project | Status |
 |---|---|---|
-| Task 01 | LinkedIn Internship Announcement | Completed |
-| Task 02 | Automated Web Scraping & Data Extraction Pipeline | Completed |
-| Task 03 | Unsupervised Machine Learning – Customer Segmentation | Pending |
-| Task 04 | Time-Series Forecasting & Interpretability Dashboard | Pending |
+| 01 | Professional LinkedIn Announcement | Completed |
+| 02 | Automated Web Scraping & Data Extraction | Completed |
+| 03 | Customer Segmentation with Clustering | Completed |
+| 04 | Time-Series Forecasting & Interpretability | Upcoming |
 
-## Repository Structure
+## Repository layout
 
 ```text
 PROGREE-DATA-SCIENCE-INTERNSHIP/
 ├── README.md
-├── PROGREE_Task_02_Web_Scraping.ipynb
-├── extracted_books.csv
-└── PROGREE_Task_02_Report.docx
+├── Task-02-Web-Scraping/
+│   ├── README.md
+│   ├── PROGREE_Task_02_Web_Scraping.ipynb
+│   ├── extracted_books.csv
+│   └── PROGREE_Task_02_Report.docx
+└── Task-03-Customer-Segmentation/
+    ├── README.md
+    ├── PROGREE_Task_03_Customer_Segmentation.ipynb
+    ├── customer_segments.csv
+    ├── cluster_summary.csv
+    ├── silhouette_comparison.csv
+    ├── run_summary.txt
+    ├── PROGREE_Task_03_Customer_Segmentation_Report.docx
+    ├── PROGREE_Task_03_Customer_Segmentation_Report.pdf
+    └── visualizations/
 ```
 
-## Task 02: Automated Web Scraping
+## Task 02 — Automated Web Scraping
 
-The Task 02 project uses the Books to Scrape practice website to collect book information across 50 catalogue pages.
+The second task involved building a small web-scraping pipeline using the Books to Scrape practice website. The notebook collects book information across catalogue pages and stores the extracted records in a CSV file.
 
-### Extracted Data
+The dataset contains **1,000 book records**, including titles, prices, numeric ratings, availability status, and product URLs.
 
-- Book title
-- Price (GBP)
-- Numeric star rating
-- Availability status
-- Product URL
+**Main tools:** Python, Requests, BeautifulSoup, lxml, Pandas, and Google Colab.
 
-The notebook execution output records 1,000 extracted books.
+[Open Task 02](./Task-02-Web-Scraping/)
 
-### Tools & Technologies
+## Task 03 — Customer Segmentation
 
-- Python
-- Requests
-- BeautifulSoup
-- lxml
-- Pandas
-- Google Colab
-- GitHub
+The third task applies unsupervised machine learning to retail transaction data. Customer-level behavioral features are created from the available UCI Online Retail dataset, standardized, reduced with PCA, and grouped using K-Means.
 
-### Task 02 Files
+The executed analysis retained **4,338 customers** from **392,617 cleaned transaction rows**. The selected model used **two clusters**, with a Silhouette Score of **0.3650**. The notebook and task README explain the workflow, results, and dataset-specific limitations.
 
-- `PROGREE_Task_02_Web_Scraping.ipynb` — scraping pipeline and execution output.
-- `extracted_books.csv` — extracted dataset.
-- `PROGREE_Task_02_Report.docx` — project report.
+**Main tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, and Scikit-learn.
+
+[Open Task 03](./Task-03-Customer-Segmentation/)
+
+## Reproducing the projects
+
+1. Open the relevant `.ipynb` notebook in Google Colab or Jupyter Notebook.
+2. Read the notes at the beginning of the notebook, especially the dataset requirements.
+3. Run the notebook cells from top to bottom.
+4. Check the generated CSV files and visualizations against the results described in the task README.
+
+The notebooks download or load their source datasets as described in the code. Large raw datasets are not committed to this repository when they can be retrieved from their original source.
 
 ## Notes
 
-Each completed task will include its relevant source code or notebook, output dataset (where applicable), and documentation/report.
+- Results are based on the data and execution environment available when each notebook was run.
+- Task 03 includes explicit notes about proxy metrics caused by missing source columns; these should be considered when interpreting the segments.
+- Task 01's LinkedIn post evidence and Task 04 materials can be added as their supporting files become available.
+
+---
+
+*Maintained as a learning and project portfolio for the PROGREE Data Science Internship.*
