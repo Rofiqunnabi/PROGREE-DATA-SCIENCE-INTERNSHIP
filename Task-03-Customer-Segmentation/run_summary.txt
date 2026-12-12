@@ -1,0 +1,24 @@
+PROGREE TASK 03 - CUSTOMER SEGMENTATION
+
+Dataset: UCI Online Retail (dataset ID 352)
+Input columns available: ['Description', 'Quantity', 'InvoiceDate', 'UnitPrice', 'CustomerID', 'Country', 'TotalAmount']
+Cleaned transaction rows: 392617
+Customers segmented: 4338
+Selected K: 2
+Final Silhouette Score: 0.3650
+PCA components: 4
+Explained variance retained: 0.9818
+
+Feature definitions and dataset limitations:
+- Frequency = number of distinct InvoiceDate timestamps per customer.
+- This is a proxy, not an exact invoice count, because InvoiceNo is absent.
+- UniqueProducts = number of distinct Description values, not StockCode.
+- AverageOrderValue = Monetary / timestamp-based Frequency; this is an approximate metric.
+- Cancellation invoices cannot be identified reliably without InvoiceNo.
+- Quantity <= 0 and UnitPrice <= 0 rows were excluded.
+
+Cluster profile:
+         Recency  Frequency  Monetary  TotalQuantity  UniqueProducts  AverageOrderValue  CustomerCount  CustomerPercentage
+Cluster                                                                                                                   
+0          36.81       7.60   4185.52        2420.32          110.32             616.75           1892               43.61
+1         135.64       1.66    395.17         233.85           24.35             265.44           2446               56.39
