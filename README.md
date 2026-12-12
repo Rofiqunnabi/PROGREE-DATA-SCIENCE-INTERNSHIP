@@ -85,7 +85,7 @@ Large raw source datasets are not committed when they can be retrieved from thei
 
 ## Notes
 
-- Task 01 is marked completed in the internship progress table; its LinkedIn evidence link has not yet been added to this repository.
+- Task 01 LinkedIn evidence: [Professional LinkedIn Announcement](https://www.linkedin.com/feed/update/urn:li:activity:7531182836058349568/).
 - Task 04 materials will be added after the task is completed.
 - Task 03 includes explicit notes about proxy metrics caused by missing source columns.
 
