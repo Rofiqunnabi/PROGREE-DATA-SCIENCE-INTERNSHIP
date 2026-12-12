@@ -69,13 +69,7 @@ These limitations matter when interpreting the segment profiles. The clustering 
 ## Files
 
 - `PROGREE_Task_03_Customer_Segmentation.ipynb` — complete notebook with code, outputs, and explanations.
-- `customer_segments.csv` — customer-level features and assigned cluster.
-- `cluster_summary.csv` — average feature profile by cluster.
-- `silhouette_comparison.csv` — silhouette scores for tested cluster counts.
-- `run_summary.txt` — concise execution summary.
-- `visualizations/` — plots generated during the analysis.
-- `PROGREE_Task_03_Customer_Segmentation_Report.docx` — editable technical report.
-- `PROGREE_Task_03_Customer_Segmentation_Report.pdf` — report in PDF format.
+- The customer-level CSV, cluster summary, silhouette comparison, run summary, seven visualization images, and DOCX/PDF report have been generated locally from the completed run. They are not yet committed in this repository; add them under this task folder before final submission.
 
 ## Run the notebook
 
